@@ -1,3 +1,7 @@
+# This repository has been archived
+
+This was an experiment in vibe coding. All source code was generated using Github Copilot.
+
 # Secure To-Do List Web Application
 
 This project is a full-stack to-do list web application built with React (frontend), Node.js/Express (backend), and MongoDB (database). It includes user authentication (JWT), input validation, CSRF protection, and security best practices.
